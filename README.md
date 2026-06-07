@@ -1,7 +1,10 @@
-# 💬 ChatMesh — Horizontally Scalable WebSocket Chat
+# 🌐 Distributed WebSocket Chat (The Architectural Upgrade/Learning)
 
-A real-time chat app built with WebSockets, Redis Pub/Sub, and Docker — designed for **horizontal scaling**.
+An experienced re-engineering project focused on upgrading legacy, single-server WebSocket concepts into a production-ready, horizontally scalable mesh architecture. 
 
+Instead of relying on a single instance's memory bottleneck, this layout modernizes the entire stack—utilizing **Docker Compose** to manage multi-instance node containers, **Nginx** to handle reverse-proxy connection balancing, and a **Redis Pub/Sub** engine to effortlessly broadcast state across isolated servers.
+
+---
 ## Architecture
 
 ```
